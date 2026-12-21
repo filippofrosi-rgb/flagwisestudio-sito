@@ -43,17 +43,17 @@ form .btn{border:0;cursor:pointer;justify-self:start}
     <h1>Diventa testimonial</h1>
     <p class="lead">Usi Flagwise Studio nel tuo lavoro? Raccontalo in un breve video sincero: in cambio ricevi la licenza completa di Flagwise, per sempre.</p>
     <ol class="passi">
-      <li><b>Ti candidi qui</b><span>Ci dici chi sei, che lavoro fai e dove pubblicheresti il video.</span></li>
+      <li><b>Ti candidi qui</b><span>Ci dici chi sei e che lavoro fai.</span></li>
       <li><b>Usi Flagwise per davvero</b><span>Con la prova gratuita di 30 giorni dal Microsoft Store, sulle tue cartelle.</span></li>
       <li><b>Registri il video entro la prova</b><span>30–60 secondi con il telefono: chi sei, che problema avevi, cosa usi di Flagwise. Ti mandiamo una traccia di domande, non un copione.</span></li>
-      <li><b>Ci mandi video e liberatoria</b><span>La liberatoria dice dove e per quanto useremo il video; puoi chiederne la rimozione.</span></li>
+      <li><b>Ci mandi video e liberatoria</b><span>La liberatoria dice dove e per quanto useremo il video, anche nella pubblicità a pagamento; puoi chiederne la rimozione.</span></li>
       <li><b>Ricevi la licenza</b><span>Un codice del Microsoft Store: Flagwise passa da prova ad acquistato, senza reinstallare.</span></li>
     </ol>
     <div class="regole">
       <h2 style="font-size:22px">Le regole</h2>
       <ul>
         <li>La licenza è per il video, <b>non per un video positivo</b>: puoi dire anche cosa non ti piace o cosa miglioreresti.</li>
-        <li>Nel video va detto chiaramente che lo fai in cambio della licenza, per esempio: «Ho registrato questo video in cambio della licenza di Flagwise Studio». Lo stesso vale per il post, se lo pubblichi anche tu.</li>
+        <li>Il video lo useremo noi sul sito, sui social e nella pubblicità di Flagwise, sempre con la dicitura che è stato fatto in cambio della licenza. Anche nel video va detto, per esempio: «Ho registrato questo video in cambio della licenza di Flagwise Studio». Se vuoi, puoi pubblicarlo anche sui tuoi canali, con la stessa dicitura.</li>
         <li>Scegliamo noi quali video pubblicare; se il tuo non lo usiamo, la licenza resta tua.</li>
         <li>Niente recensioni sullo Store in cambio della licenza: se vuoi lasciarne una, è una scelta libera.</li>
         <li>Se la tua professione ha regole sulla pubblicità (per esempio l'ordine degli avvocati o dei medici), controllale prima di candidarti.</li>
@@ -69,7 +69,7 @@ form .btn{border:0;cursor:pointer;justify-self:start}
       <option value="">Scegli…</option><option>Commercialista, consulente del lavoro</option><option>Avvocato</option><option>Notaio</option><option>Geometra, architetto, ingegnere</option><option>Amministratore di condominio</option><option>Agenzia immobiliare, assicurazioni</option><option>Impresa edile</option><option>Artigiano</option><option>Medico, dentista, fisioterapista</option><option>Altro</option>
     </select></label>
     <label>Città<input id="citta" name="citta" autocomplete="address-level2"></label>
-    <label>Dove pubblicheresti il video?<input id="dove" name="dove" placeholder="LinkedIn, Instagram, sito dello studio…"></label>
+    <label>Da quanti anni fai questo lavoro?<input id="anni" name="anni" inputmode="numeric"></label>
     <label>Due righe su come lavori oggi<textarea id="msg" name="msg" rows="4"></textarea></label>
     <label class="check"><input id="ok" name="ok" type="checkbox" required><span>Ho letto le regole e l'<a href="privacy.html">informativa sulla privacy</a>.</span></label>
     <button class="btn pri" type="submit">Prepara l'email di candidatura</button>
@@ -89,7 +89,7 @@ form .btn{border:0;cursor:pointer;justify-self:start}
     }
     const righe = [
       "Nome: " + $("nome").value.trim(), "Email: " + $("email").value.trim(), "Professione: " + $("prof").value,
-      "Città: " + $("citta").value.trim(), "Dove pubblicherei il video: " + $("dove").value.trim(), "", $("msg").value.trim(), "",
+      "Città: " + $("citta").value.trim(), "Anni di lavoro: " + $("anni").value.trim(), "", $("msg").value.trim(), "",
       "Ho letto le regole per i testimonial e l'informativa sulla privacy.",
     ];
     location.href = "mailto:info@flagwisestudio.com?subject=" + encodeURIComponent("Candidatura testimonial - " + $("nome").value.trim()) + "&body=" + encodeURIComponent(righe.join("\n"));

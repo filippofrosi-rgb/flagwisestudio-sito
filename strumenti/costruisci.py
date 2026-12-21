@@ -5,7 +5,7 @@ Ogni file in pagine/ inizia con tre righe:  titolo | descrizione | voce del menu
 import pathlib, html
 
 RADICE = pathlib.Path(__file__).resolve().parent.parent
-MENU = [("index", "Home"), ("funzioni", "Funzioni"), ("per-chi", "Per chi"), ("prezzo", "Prezzo"), ("storia", "La storia"), ("assistenza", "Assistenza")]
+MENU = [("index", "Home"), ("funzioni", "Funzioni"), ("per-chi", "Per chi"), ("prezzo", "Prezzo"), ("storia", "La storia"), ("testimonial", "Diventa testimonial"), ("assistenza", "Assistenza")]
 STORE = '<a class="btn pri" href="prezzo.html#store">Provalo 30 giorni gratis</a>'
 
 TESTA = """<!DOCTYPE html>

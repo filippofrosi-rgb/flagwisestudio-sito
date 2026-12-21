@@ -39,11 +39,12 @@ img{max-width:100%;height:auto;display:block}
 .top nav{display:flex;gap:4px;flex-wrap:wrap}
 .top nav a{color:var(--asta);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:16px}
 .top nav a:hover,.top nav a[aria-current]{background:#ffffff14}
+.top nav a[href="testimonial.html"]{color:var(--ciano);font-weight:600}
 .top .btn{min-height:42px;padding:8px 16px;font-size:15px}
 .menu{display:none;color:var(--asta)}
 .menu summary{list-style:none;cursor:pointer;padding:10px 12px;border:1px solid #ffffff33;border-radius:8px}
 .menu summary::-webkit-details-marker{display:none}
-@media(max-width:1060px){.top nav,.top .btn{display:none}.menu{display:block}
+@media(max-width:1240px){.top nav,.top .btn{display:none}.menu{display:block}
   .menu[open] nav{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:var(--notte);padding:8px max(5vw,16px) 16px;border-bottom:1px solid #ffffff14}}
 
 /* piede */

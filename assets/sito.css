@@ -19,7 +19,8 @@ h2{font-size:clamp(28px,3.6vw,42px);font-weight:700}
 h3{font-size:21px;font-weight:600;line-height:1.25}
 p{margin:0 0 1em}
 a{color:var(--acc)}
-img{max-width:100%;height:auto;display:block}
+img,video{max-width:100%;height:auto;display:block}
+video.anim{width:100%;background:#e9ecf5}
 .band{padding-block:clamp(44px,7vw,96px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1180px;margin-inline:auto}
 .lead{font-size:clamp(18px,2vw,21px);color:var(--soft);max-width:62ch}

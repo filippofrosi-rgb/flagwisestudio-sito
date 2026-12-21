@@ -77,25 +77,25 @@
     <p class="prob">«Ho centinaia di cartelle e sembrano tutte uguali»</p>
     <h3>Ogni pratica con il suo aspetto</h3>
     <p>Colore, evidenziatore, grassetto, corsivo, barrato, un'icona. Salva le combinazioni come stili rapidi e applicale con un tasto: «Urgente», «Da rivedere», «Fattura saldata».</p>
-  </div><img class="shot" src="assets/img/stili-dettaglio.webp" loading="lazy" width="1170" height="430" alt="Nomi di file con colori, evidenziatore, maiuscoletto e barrato, e gli stili rapidi Urgente, Da rivedere, Fattura saldata."></div>
+  </div><video class="shot anim" muted loop playsinline preload="none" poster="assets/video/stili.jpg" data-src="assets/video/stili.mp4" width="1280" height="800" aria-label="Animazione: con i tasti si danno priorità, stato e uno stile rapido ai file, che diventano rossi, in maiuscolo o evidenziati."></video></div>
 
   <div class="riga"><div class="t">
     <p class="prob">«Ho paura di dimenticare una scadenza»</p>
     <h3>Scadenze sulle pratiche, con gli avvisi</h3>
     <p>Metti la scadenza direttamente sulla cartella o sul file, anche ricorrente. Flagwise ti avvisa in tempo e la pagina Oggi ti dice ogni mattina cosa scade e cosa è in ritardo.</p>
-  </div><img class="shot" src="assets/img/bacheca-scura.webp" loading="lazy" width="1440" height="880" alt="Pagina Oggi di Flagwise in tema scuro, con scadenze di oggi, in ritardo e della settimana."></div>
+  </div><video class="shot anim" muted loop playsinline preload="none" poster="assets/video/scadenze.jpg" data-src="assets/video/scadenze.mp4" width="1280" height="800" aria-label="Animazione: si mette la scadenza a una fattura e la pagina Oggi mostra scadute, in scadenza oggi e nei prossimi giorni, con il promemoria."></video></div>
 
   <div class="riga"><div class="t">
     <p class="prob">«Non trovo mai il documento che mi serve»</p>
     <h3>Ricerca in tutti gli archivi</h3>
     <p>Cerca per nome, etichetta, nota, cliente, priorità o scadenza, anche dentro il testo dei documenti. Le viste rapide mostrano subito ciò che è da gestire o scaduto.</p>
-  </div><img class="shot" src="assets/img/ricerca-filtri.webp" loading="lazy" width="1440" height="900" alt="Ricerca avanzata di Flagwise con i filtri per priorità, stato e scadenza."></div>
+  </div><video class="shot anim" muted loop playsinline preload="none" poster="assets/video/ricerca.jpg" data-src="assets/video/ricerca.mp4" width="1280" height="800" aria-label="Animazione: la ricerca di F24 trova i documenti in tutto l'archivio, anche dal testo dei PDF."></video></div>
 
   <div class="riga"><div class="t">
     <p class="prob">«Passo la giornata tra Outlook, PDF e cartelle»</p>
     <h3>Calendario, email e PDF nello stesso posto</h3>
     <ul><li>Appuntamenti collegati a clienti e pratiche, sincronizzati con Outlook e Microsoft 365.</li><li>Email salvate nella cartella della pratica, anche da Gmail e PEC.</li><li>Un editor PDF completo: unire, firmare, compilare, oscurare, convertire in PDF/A.</li></ul>
-  </div><img class="shot" src="assets/img/calendario-agenda-outlook.webp" loading="lazy" width="1440" height="900" alt="Agenda di Flagwise con gli appuntamenti di Outlook e dei clienti."></div>
+  </div><video class="shot anim" muted loop playsinline preload="none" poster="assets/video/pdf.jpg" data-src="assets/video/pdf.mp4" width="1280" height="800" aria-label="Animazione: nell'editor PDF si evidenzia l'importo e si aggiunge il timbro PAGATO."></video></div>
 </div></section>
 
 <style>
@@ -126,14 +126,8 @@
     <p class="lead">Trinity è l'assistente di Flagwise: capisce le richieste scritte o a voce, in cinque lingue, e le trasforma in azioni. Funziona sul tuo PC, senza mandare niente su Internet.</p>
     <p class="note">Serve una scheda video con almeno 8 GB di memoria. Sui PC senza, Flagwise funziona lo stesso, senza Trinity.</p>
   </div>
-  <div class="chat" aria-label="Esempio di conversazione con Trinity">
-    <p class="tu">Cosa scade questa settimana?</p>
-    <p class="tr">Tre cose: F24 Rossi Srl domani, dichiarazione Bianchi giovedì, contratto Verdi venerdì.</p>
-    <p class="tu">Metti priorità alta al contratto Verdi e sposta la scadenza a lunedì.</p>
-    <p class="tr">Fatto. Se ci ripensi c'è «Annulla».</p>
-  </div>
+  <video class="shot anim" muted loop playsinline preload="none" poster="assets/video/trinity.jpg" data-src="assets/video/trinity.mp4" width="1132" height="800" aria-label="Animazione: a Trinity si chiede cosa scade questa settimana e di mettere priorità alta a una fattura; risponde ed esegue."></video>
 </div></section>
-<p class="note wrap" style="padding-inline:max(5vw,16px);margin-top:-36px">Conversazione di esempio, con clienti inventati.</p>
 
 <style>
 .tmb{background:var(--bg2)}
@@ -158,6 +152,22 @@
   <p>30 giorni gratis, poi 49,99 € una volta sola. Nessun abbonamento.</p>
   <a class="btn" href="prezzo.html#store">Scopri come averlo</a>
 </div></section>
+<p class="note wrap" style="padding:0 max(5vw,16px) 24px">Le animazioni mostrano Flagwise Studio con un archivio di esempio: clienti e documenti inventati.</p>
+<script>
+{
+  const calma = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const vs = document.querySelectorAll("video.anim");
+  const carica = (v) => { if (!v.src) v.src = v.dataset.src; };
+  if (calma) vs.forEach((v) => { v.controls = true; v.preload = "none"; v.addEventListener("play", () => carica(v), { once: true }); });
+  else if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((es) => es.forEach((e) => {
+      const v = e.target;
+      if (e.isIntersecting) { carica(v); v.play().catch(() => {}); } else v.pause();
+    }), { rootMargin: "200px 0px" });
+    vs.forEach((v) => io.observe(v));
+  } else vs.forEach((v) => { carica(v); v.autoplay = true; });
+}
+</script>
 </main>
 <footer class="piede band"><div class="wrap">
   <div><a class="logo" href="index.html"><img src="logo.svg" alt="" width="34" height="34">Flagwise <span>Studio</span></a>

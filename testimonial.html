@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diventa testimonial · Flagwise Studio</title>
+<meta name="claude:search" content="Sito di Flagwise Studio, file manager per Windows per professionisti: classificazione di file e cartelle, scadenze, calendario, editor PDF e assistente Trinity. Pagine con testata scura blu notte, schermate del programma, prezzo e assistenza. Sito di presentazione di un software, landing page.">
+<meta name="description" content="Professionisti che usano Flagwise Studio: un video sincero sul tuo lavoro in cambio della licenza completa. Regole, passi e candidatura.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/font/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/sito.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><img src="logo.svg" alt="" width="34" height="34">Flagwise <span>Studio</span></a>
+  <nav aria-label="Menu principale"><a href="index.html">Home</a><a href="funzioni.html">Funzioni</a><a href="per-chi.html">Per chi</a><a href="prezzo.html">Prezzo</a><a href="storia.html">La storia</a><a href="assistenza.html">Assistenza</a></nav>
+  <a class="btn pri" href="prezzo.html#store">Provalo 30 giorni gratis</a>
+  <details class="menu"><summary aria-label="Apri il menu">Menu</summary><nav aria-label="Menu"><a href="index.html">Home</a><a href="funzioni.html">Funzioni</a><a href="per-chi.html">Per chi</a><a href="prezzo.html">Prezzo</a><a href="storia.html">La storia</a><a href="assistenza.html">Assistenza</a></nav></details>
+</div></header>
+<main>
+<style>
+.tm .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:start}
+.passi{counter-reset:p;list-style:none;padding:0;margin:24px 0}
+.passi li{counter-increment:p;position:relative;padding:0 0 18px 52px}
+.passi li::before{content:counter(p);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;background:var(--ciano);color:#062030;font:700 18px/36px "Space Grotesk",sans-serif;text-align:center}
+.passi b{display:block}
+.passi span{color:var(--soft)}
+.regole{background:var(--bg2);border-radius:14px;padding:20px 24px}
+.regole ul{padding-left:20px;margin:0}
+.regole li{margin-bottom:8px}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px Inter,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px;width:100%}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--viola);outline-offset:1px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:22px;min-height:22px;margin-top:2px;flex:none}
+form .btn{border:0;cursor:pointer;justify-self:start}
+#esito{margin:0;font-size:15px}
+@media(max-width:860px){.tm .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band tm"><div class="wrap">
+  <div>
+    <h1>Diventa testimonial</h1>
+    <p class="lead">Usi Flagwise Studio nel tuo lavoro? Raccontalo in un breve video sincero: in cambio ricevi la licenza completa di Flagwise, per sempre.</p>
+    <ol class="passi">
+      <li><b>Ti candidi qui</b><span>Ci dici chi sei, che lavoro fai e dove pubblicheresti il video.</span></li>
+      <li><b>Usi Flagwise per davvero</b><span>Con la prova gratuita di 30 giorni dal Microsoft Store, sulle tue cartelle.</span></li>
+      <li><b>Registri il video entro la prova</b><span>30–60 secondi con il telefono: chi sei, che problema avevi, cosa usi di Flagwise. Ti mandiamo una traccia di domande, non un copione.</span></li>
+      <li><b>Ci mandi video e liberatoria</b><span>La liberatoria dice dove e per quanto useremo il video; puoi chiederne la rimozione.</span></li>
+      <li><b>Ricevi la licenza</b><span>Un codice del Microsoft Store: Flagwise passa da prova ad acquistato, senza reinstallare.</span></li>
+    </ol>
+    <div class="regole">
+      <h2 style="font-size:22px">Le regole</h2>
+      <ul>
+        <li>La licenza è per il video, <b>non per un video positivo</b>: puoi dire anche cosa non ti piace o cosa miglioreresti.</li>
+        <li>Nel video e nel post va detto chiaramente che hai ricevuto la licenza in cambio del video.</li>
+        <li>Scegliamo noi quali video pubblicare; se il tuo non lo usiamo, la licenza resta tua.</li>
+        <li>Niente recensioni sullo Store in cambio della licenza: se vuoi lasciarne una, è una scelta libera.</li>
+        <li>Se la tua professione ha regole sulla pubblicità (per esempio l'ordine degli avvocati o dei medici), controllale prima di candidarti.</li>
+      </ul>
+    </div>
+  </div>
+
+  <form id="cand" novalidate>
+    <h2 style="font-size:26px;margin:0">Candidatura</h2>
+    <label>Nome e cognome<input id="nome" name="nome" autocomplete="name" required></label>
+    <label>Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+    <label>Professione<select id="prof" name="prof" required>
+      <option value="">Scegli…</option><option>Commercialista, consulente del lavoro</option><option>Avvocato</option><option>Notaio</option><option>Geometra, architetto, ingegnere</option><option>Amministratore di condominio</option><option>Agenzia immobiliare, assicurazioni</option><option>Impresa edile</option><option>Artigiano</option><option>Medico, dentista, fisioterapista</option><option>Altro</option>
+    </select></label>
+    <label>Città<input id="citta" name="citta" autocomplete="address-level2"></label>
+    <label>Dove pubblicheresti il video?<input id="dove" name="dove" placeholder="LinkedIn, Instagram, sito dello studio…"></label>
+    <label>Due righe su come lavori oggi<textarea id="msg" name="msg" rows="4"></textarea></label>
+    <label class="check"><input id="ok" name="ok" type="checkbox" required><span>Ho letto le regole e l'<a href="privacy.html">informativa sulla privacy</a>.</span></label>
+    <button class="btn pri" type="submit">Prepara l'email di candidatura</button>
+    <p id="esito" class="note">Il pulsante apre il tuo programma di posta con la candidatura già scritta per info@flagwisestudio.com: la invii tu. Se non si apre, scrivici direttamente a quell'indirizzo.</p>
+  </form>
+</div></section>
+
+<script>
+{
+  const f = document.getElementById("cand"), $ = (i) => document.getElementById(i), out = $("esito");
+  f.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const mancano = [["nome", "nome"], ["email", "email"], ["prof", "professione"]].filter(([i]) => !$(i).value.trim()).map(([, n]) => n);
+    if (mancano.length || !$("ok").checked) {
+      out.textContent = mancano.length ? "Manca: " + mancano.join(", ") + "." : "Spunta la casella delle regole e dell'informativa.";
+      return;
+    }
+    const righe = [
+      "Nome: " + $("nome").value.trim(), "Email: " + $("email").value.trim(), "Professione: " + $("prof").value,
+      "Città: " + $("citta").value.trim(), "Dove pubblicherei il video: " + $("dove").value.trim(), "", $("msg").value.trim(), "",
+      "Ho letto le regole per i testimonial e l'informativa sulla privacy.",
+    ];
+    location.href = "mailto:info@flagwisestudio.com?subject=" + encodeURIComponent("Candidatura testimonial - " + $("nome").value.trim()) + "&body=" + encodeURIComponent(righe.join("\n"));
+    out.textContent = "Si sta aprendo il tuo programma di posta: controlla e premi Invia. Se non si apre, scrivi a info@flagwisestudio.com.";
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</main>
+<footer class="piede band"><div class="wrap">
+  <div><a class="logo" href="index.html"><img src="logo.svg" alt="" width="34" height="34">Flagwise <span>Studio</span></a>
+    <p style="margin-top:12px">Il file manager per chi lavora tra pratiche, clienti e scadenze. Tutto sul tuo PC.</p></div>
+  <div><h3>Flagwise Studio</h3><a href="funzioni.html">Funzioni</a><a href="prezzo.html">Prezzo e requisiti</a><a href="storia.html">Com'è nato</a><a href="per-chi.html">Per chi</a><a href="novita.html">In arrivo</a><a href="testimonial.html">Diventa testimonial</a></div>
+  <div><h3>Dallo stesso autore</h3><a href="exscribo.html">Exscribo Studio</a><h3 style="margin-top:18px">Aiuto</h3><a href="assistenza.html">Assistenza e manuale</a><a href="mailto:support@flagwisestudio.com">support@flagwisestudio.com</a><a href="mailto:info@flagwisestudio.com">info@flagwisestudio.com</a></div>
+  <div><h3>Note legali</h3><a href="privacy.html">Informativa sulla privacy</a><a href="termini.html">Termini di utilizzo</a><a href="licenze.html">Licenze di terze parti</a></div>
+  <p class="fine">© 2026 Filippo Frosi · Flagwise Studio. Questo sito non usa cookie e non traccia le visite. Microsoft, Windows, Outlook e Microsoft 365 sono marchi di Microsoft Corporation.</p>
+</div></footer>
+</body>
+</html>

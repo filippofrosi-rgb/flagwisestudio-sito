@@ -43,7 +43,7 @@ img{max-width:100%;height:auto;display:block}
 .menu{display:none;color:var(--asta)}
 .menu summary{list-style:none;cursor:pointer;padding:10px 12px;border:1px solid #ffffff33;border-radius:8px}
 .menu summary::-webkit-details-marker{display:none}
-@media(max-width:900px){.top nav,.top .btn{display:none}.menu{display:block}
+@media(max-width:1060px){.top nav,.top .btn{display:none}.menu{display:block}
   .menu[open] nav{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:var(--notte);padding:8px max(5vw,16px) 16px;border-bottom:1px solid #ffffff14}}
 
 /* piede */

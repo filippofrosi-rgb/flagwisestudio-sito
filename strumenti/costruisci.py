@@ -5,7 +5,7 @@ Ogni file in pagine/ inizia con tre righe:  titolo | descrizione | voce del menu
 import pathlib, html
 
 RADICE = pathlib.Path(__file__).resolve().parent.parent
-MENU = [("index", "Home"), ("funzioni", "Funzioni"), ("prezzo", "Prezzo"), ("storia", "La storia"), ("assistenza", "Assistenza")]
+MENU = [("index", "Home"), ("funzioni", "Funzioni"), ("per-chi", "Per chi"), ("prezzo", "Prezzo"), ("storia", "La storia"), ("assistenza", "Assistenza")]
 STORE = '<a class="btn pri" href="prezzo.html#store">Provalo 30 giorni gratis</a>'
 
 TESTA = """<!DOCTYPE html>
@@ -34,8 +34,8 @@ PIEDE = """</main>
 <footer class="piede band"><div class="wrap">
   <div><a class="logo" href="index.html"><img src="logo.svg" alt="" width="34" height="34">Flagwise <span>Studio</span></a>
     <p style="margin-top:12px">Il file manager per chi lavora tra pratiche, clienti e scadenze. Tutto sul tuo PC.</p></div>
-  <div><h3>Flagwise Studio</h3><a href="funzioni.html">Funzioni</a><a href="prezzo.html">Prezzo e requisiti</a><a href="storia.html">Com'è nato</a><a href="novita.html">In arrivo</a></div>
-  <div><h3>Aiuto</h3><a href="assistenza.html">Assistenza e manuale</a><a href="mailto:support@flagwisestudio.com">support@flagwisestudio.com</a><a href="mailto:info@flagwisestudio.com">info@flagwisestudio.com</a></div>
+  <div><h3>Flagwise Studio</h3><a href="funzioni.html">Funzioni</a><a href="prezzo.html">Prezzo e requisiti</a><a href="storia.html">Com'è nato</a><a href="per-chi.html">Per chi</a><a href="novita.html">In arrivo</a><a href="testimonial.html">Diventa testimonial</a></div>
+  <div><h3>Dallo stesso autore</h3><a href="exscribo.html">Exscribo Studio</a><h3 style="margin-top:18px">Aiuto</h3><a href="assistenza.html">Assistenza e manuale</a><a href="mailto:support@flagwisestudio.com">support@flagwisestudio.com</a><a href="mailto:info@flagwisestudio.com">info@flagwisestudio.com</a></div>
   <div><h3>Note legali</h3><a href="privacy.html">Informativa sulla privacy</a><a href="termini.html">Termini di utilizzo</a><a href="licenze.html">Licenze di terze parti</a></div>
   <p class="fine">© {anno} Filippo Frosi · Flagwise Studio. Questo sito non usa cookie e non traccia le visite. Microsoft, Windows, Outlook e Microsoft 365 sono marchi di Microsoft Corporation.</p>
 </div></footer>

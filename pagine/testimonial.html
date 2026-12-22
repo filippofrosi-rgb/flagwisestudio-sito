@@ -75,6 +75,7 @@ form .btn{border:0;cursor:pointer;justify-self:start}
       "Città: " + $("citta").value.trim(), "Anni di lavoro: " + $("anni").value.trim(), "", $("msg").value.trim(), "",
       "Ho letto le regole per i testimonial e l'informativa sulla privacy.",
     ];
+    if (window.fwConta) window.fwConta("testimonial-candidatura");
     location.href = "mailto:info@flagwisestudio.com?subject=" + encodeURIComponent("Candidatura testimonial - " + $("nome").value.trim()) + "&body=" + encodeURIComponent(righe.join("\n"));
     out.textContent = "Si sta aprendo il tuo programma di posta: controlla e premi Invia. Se non si apre, scrivi a info@flagwisestudio.com.";
   });

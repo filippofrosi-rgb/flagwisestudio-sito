@@ -57,3 +57,15 @@ video.anim{width:100%;background:#e9ecf5}
 .piede .fine{grid-column:1/-1;border-top:1px solid #ffffff1a;padding-top:20px;font-size:14px}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* newsletter nel piede */
+.piede .news{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px 28px;align-items:center;padding-bottom:26px;border-bottom:1px solid #ffffff1a}
+.piede .news p{margin:6px 0 0}
+.piede .news a{display:inline;padding:0;color:var(--ciano)}
+.news .vis{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.news .nascosto{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.news-riga{display:flex;gap:10px;flex-wrap:wrap}
+.news-riga input{flex:1 1 220px;min-width:0;font:inherit;font-size:16px;padding:12px 14px;border-radius:10px;border:1px solid #ffffff33;background:#ffffff10;color:#fff}
+.news-riga input::placeholder{color:#8f9bc2}
+.news-riga input:focus{outline:2px solid var(--ciano);outline-offset:1px}
+.news-esito{font-size:14px}
+.news-esito.ok{color:#7ee2b8}.news-esito.err{color:#ffb4a8}

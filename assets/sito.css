@@ -37,15 +37,15 @@ video.anim{width:100%;background:#e9ecf5}
 .logo{display:flex;align-items:center;gap:10px;color:var(--asta);text-decoration:none;font:700 19px "Space Grotesk",sans-serif;margin-right:auto}
 .logo img{width:34px;height:34px}
 .logo span{color:var(--ciano)}
-.top nav{display:flex;gap:4px;flex-wrap:wrap}
+.top nav{display:flex;gap:4px;flex-wrap:nowrap;white-space:nowrap}
 .top nav a{color:var(--asta);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:16px}
 .top nav a:hover,.top nav a[aria-current]{background:#ffffff14}
 .top nav a[href="testimonial.html"]{color:var(--ciano);font-weight:600}
-.top .btn{min-height:42px;padding:8px 16px;font-size:15px}
+.top .btn{min-height:42px;padding:8px 16px;font-size:15px;white-space:nowrap}
 .menu{display:none;color:var(--asta)}
 .menu summary{list-style:none;cursor:pointer;padding:10px 12px;border:1px solid #ffffff33;border-radius:8px}
 .menu summary::-webkit-details-marker{display:none}
-@media(max-width:1240px){.top nav,.top .btn{display:none}.menu{display:block}
+@media(max-width:1480px){.top nav,.top .btn{display:none}.menu{display:block}
   .menu[open] nav{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:var(--notte);padding:8px max(5vw,16px) 16px;border-bottom:1px solid #ffffff14}}
 
 /* piede */
@@ -69,3 +69,12 @@ video.anim{width:100%;background:#e9ecf5}
 .news-riga input:focus{outline:2px solid var(--ciano);outline-offset:1px}
 .news-esito{font-size:14px}
 .news-esito.ok{color:#7ee2b8}.news-esito.err{color:#ffb4a8}
+/* scelta della lingua */
+.top .lingue{display:flex;gap:2px;flex-wrap:nowrap}
+.top .lingue a{color:#C6CFEA;font-size:13px;font-weight:600;padding:8px 6px;border-radius:6px;min-width:30px;text-align:center}
+.top .lingue a:hover{background:#ffffff14;color:#fff}
+.top .lingue a[aria-current]{color:var(--ciano);background:none}
+.lingue-m{display:none}
+@media(max-width:1480px){.menu[open] .lingue-m{display:flex;flex-wrap:wrap;gap:4px;padding-top:8px;margin-top:6px;border-top:1px solid #ffffff14}
+  .top .lingue-m a{font-size:15px}
+  .top .lingue-m a[aria-current]{color:var(--ciano);font-weight:600}}

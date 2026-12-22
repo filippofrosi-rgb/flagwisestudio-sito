@@ -1,0 +1,2170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Third-party licences · Flagwise Studio</title>
+<meta name="claude:search" content="Website of Flagwise Studio, a Windows file manager for professionals: tagging of files and folders, deadlines, calendar, PDF editor and the Trinity assistant. Pages with a dark navy header, screenshots of the app, pricing and support. Software product website, landing page.">
+<meta name="description" content="Open source components used by Flagwise Studio and their licences.">
+<link rel="canonical" href="https://flagwisestudio.com/en/licenze.html">
+<link rel="alternate" hreflang="it" href="https://flagwisestudio.com/licenze.html">
+<link rel="alternate" hreflang="en" href="https://flagwisestudio.com/en/licenze.html">
+<link rel="alternate" hreflang="de" href="https://flagwisestudio.com/de/licenze.html">
+<link rel="alternate" hreflang="es" href="https://flagwisestudio.com/es/licenze.html">
+<link rel="alternate" hreflang="fr" href="https://flagwisestudio.com/fr/licenze.html">
+<link rel="alternate" hreflang="x-default" href="https://flagwisestudio.com/en/licenze.html">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/font/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/sito.css">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="45bb6649-859d-4a66-8a20-f7194461d62a" data-domains="flagwisestudio.com"></script>
+<script defer src="../assets/sito.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><img src="../logo.svg" alt="" width="34" height="34">Flagwise <span>Studio</span></a>
+  <nav aria-label="Main menu"><a href="index.html">Home</a><a href="funzioni.html">Features</a><a href="per-chi.html">Who it's for</a><a href="prezzo.html">Pricing</a><a href="storia.html">The story</a><a href="testimonial.html">Become a testimonial</a><a href="assistenza.html">Support</a></nav>
+  <a class="btn pri" href="prezzo.html#store">Try it free for 30 days</a>
+  <nav class="lingue" aria-label="Language"><a href="../licenze.html" hreflang="it" lang="it" title="Italiano">IT</a><a href="licenze.html" hreflang="en" lang="en" aria-current="true" title="English">EN</a><a href="../de/licenze.html" hreflang="de" lang="de" title="Deutsch">DE</a><a href="../es/licenze.html" hreflang="es" lang="es" title="Español">ES</a><a href="../fr/licenze.html" hreflang="fr" lang="fr" title="Français">FR</a></nav>
+  <details class="menu"><summary aria-label="Open the menu">Menu</summary><nav aria-label="Menu"><a href="index.html">Home</a><a href="funzioni.html">Features</a><a href="per-chi.html">Who it's for</a><a href="prezzo.html">Pricing</a><a href="storia.html">The story</a><a href="testimonial.html">Become a testimonial</a><a href="assistenza.html">Support</a><div class="lingue-m" role="group" aria-label="Language"><a href="../licenze.html" hreflang="it" lang="it">Italiano</a><a href="licenze.html" hreflang="en" lang="en" aria-current="true">English</a><a href="../de/licenze.html" hreflang="de" lang="de">Deutsch</a><a href="../es/licenze.html" hreflang="es" lang="es">Español</a><a href="../fr/licenze.html" hreflang="fr" lang="fr">Français</a></div></nav></details>
+</div></header>
+<main>
+<style>
+.doc{max-width:820px;margin-inline:auto}
+.doc h1{font-size:clamp(32px,4.5vw,46px)}
+.doc h2{font-size:26px;margin-top:1.6em}.doc h3,.doc h4{font-size:20px;margin-top:1.4em;font-family:"Space Grotesk",sans-serif}
+.doc li{margin-bottom:6px}.doc code{font-size:.9em;background:var(--bg2);padding:1px 5px;border-radius:4px}
+.doc .scroll{overflow-x:auto}.doc table{border-collapse:collapse;font-size:15px;width:100%}.doc td,.doc th{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.doc .box{background:var(--bg2);border-radius:12px;padding:18px 22px;margin:0 0 1.6em}
+</style>
+<section class="band"><div class="doc">
+<h1>Third-party components</h1>
+<p class="note">This is a translation of the Italian original. In case of any discrepancy, the <a href="../licenze.html">Italian version</a> prevails.</p>
+<p>Flagwise Studio includes the following open source components. All licences allow the software to be used, modified and distributed commercially, provided these notices are reproduced.</p>
+<h2>User interface (folder <code>src/vendor</code> and icons)</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Licence</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PDF.js 6.5 (Mozilla Foundation)</td>
+<td>Apache-2.0</td>
+<td>https://github.com/mozilla/pdf.js</td>
+</tr>
+<tr>
+<td>OpenJPEG (included in PDF.js, JPEG 2000 decoding)</td>
+<td>BSD-2-Clause</td>
+<td>https://github.com/uclouvain/openjpeg</td>
+</tr>
+<tr>
+<td>PDFium's JBIG2 (included in PDF.js)</td>
+<td>BSD-3-Clause</td>
+<td>https://pdfium.googlesource.com/pdfium</td>
+</tr>
+<tr>
+<td>qcms (included in PDF.js, colour management)</td>
+<td>MIT</td>
+<td>https://github.com/FirefoxGraphics/qcms</td>
+</tr>
+<tr>
+<td>pdf-lib 1.17 (Andrew Dillon) — PDF tools; includes pako (MIT/Zlib) and UPNG (MIT)</td>
+<td>MIT</td>
+<td>https://github.com/Hopding/pdf-lib</td>
+</tr>
+<tr>
+<td>mammoth 1.13 (Michael Williamson) — simplified preview of Word documents; includes JSZip (MIT licence chosen), underscore, bluebird, xmlbuilder (MIT)</td>
+<td>BSD-2-Clause</td>
+<td>https://github.com/mwilliamson/mammoth.js</td>
+</tr>
+<tr>
+<td>Tesseract OCR 5 (Google / Tesseract community), compiled to WebAssembly by tesseract.js-core 7</td>
+<td>Apache-2.0</td>
+<td>https://github.com/tesseract-ocr/tesseract</td>
+</tr>
+<tr>
+<td>tesseract.js 7 (Project Naptha) — include regenerator-runtime (MIT), buffer (MIT), ieee754 (BSD-3-Clause), zlib.js (MIT)</td>
+<td>Apache-2.0</td>
+<td>https://github.com/naptha/tesseract.js</td>
+</tr>
+<tr>
+<td>tessdata_best language models (ita, eng, deu, spa, fra), @tesseract.js-data packages</td>
+<td>Apache-2.0</td>
+<td>https://github.com/tesseract-ocr/tessdata_best</td>
+</tr>
+<tr>
+<td>UTIF.js 3.1 (Photopea) — reading TIFF images</td>
+<td>MIT</td>
+<td>https://github.com/photopea/UTIF.js</td>
+</tr>
+<tr>
+<td>pako 2.2 (inflate)</td>
+<td>MIT and Zlib</td>
+<td>https://github.com/nodeca/pako</td>
+</tr>
+<tr>
+<td>Fluent UI System Icons (Microsoft Corporation)</td>
+<td>MIT</td>
+<td>https://github.com/microsoft/fluentui-system-icons</td>
+</tr>
+<tr>
+<td>Space Grotesk font (Florian Karsten), used in the logo and installer images</td>
+<td>SIL Open Font License 1.1</td>
+<td>https://github.com/floriankarsten/space-grotesk</td>
+</tr>
+</tbody>
+</table></div>
+<p>The full licence texts of PDF.js and its modules are in <code>src/vendor/pdfjs/LICENSE</code> and <code>src/vendor/pdfjs/wasm/LICENSE_*</code>; those of pdf-lib and mammoth in <code>src/vendor/pdf-lib/LICENSE.md</code> and <code>src/vendor/mammoth/LICENSE</code>; those of Tesseract in <code>src/vendor/tesseract/</code> (LICENSE.md, core/LICENSE, lang/LICENSE) and those of UTIF.js and pako in <code>src/vendor/utif/</code>.</p>
+<h2>Trinity (downloaded on first use into the app's data folder)</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Licence</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>llama.cpp (ggml-org), model runtime engine (llama-server, Vulkan build)</td>
+<td>MIT</td>
+<td>https://github.com/ggml-org/llama.cpp</td>
+</tr>
+<tr>
+<td>Ministral 3 8B Instruct 2512 (Mistral AI), language model in GGUF format</td>
+<td>Apache-2.0</td>
+<td>https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512</td>
+</tr>
+<tr>
+<td>Trinity adapter (Filippo Frosi), trained on Ministral 3 8B, included in the app</td>
+<td>part of Flagwise Studio</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Apache 2.0 licence text is in <code>src/vendor/pdfjs/LICENSE</code>; the MIT licence of llama.cpp is distributed with the downloaded engine.</p>
+<h2>Trinity's voice</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Licence</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>whisper.cpp (ggml-org), speech recognition (whisper-cli, downloaded on first use)</td>
+<td>MIT</td>
+<td>https://github.com/ggml-org/whisper.cpp</td>
+</tr>
+<tr>
+<td>Whisper small (OpenAI), recognition model in GGML format (downloaded on first use)</td>
+<td>MIT</td>
+<td>https://huggingface.co/ggerganov/whisper.cpp</td>
+</tr>
+<tr>
+<td>ONNX Runtime (Microsoft), runtime for the voice models, included in the app (<code>voce/onnxruntime.dll</code>)</td>
+<td>MIT</td>
+<td>https://github.com/microsoft/onnxruntime</td>
+</tr>
+<tr>
+<td>Pocket TTS (Kyutai), speech synthesis model, ONNX export by KevinAHM (downloaded on first use)</td>
+<td>CC BY 4.0</td>
+<td>https://huggingface.co/kyutai/pocket-tts · https://huggingface.co/KevinAHM/pocket-tts-onnx</td>
+</tr>
+</tbody>
+</table></div>
+<p>sRGB colour profile for PDF/A copies (<code>src/vendor/icc/sRGB-v2-micro.icc</code>): Compact ICC Profiles by Clinton Ingram, CC0 1.0 licence (https://github.com/saucecontrol/Compact-ICC-Profiles).</p>
+<p>The voice models are downloaded first from the identical copies published at https://github.com/filippofrosi-rgb/flagwise-voce (under the same licences) and, if those don't respond, from the sources listed.</p>
+<p>Pocket TTS: © Kyutai, Creative Commons Attribution 4.0 licence (https://creativecommons.org/licenses/by/4.0/); ONNX conversion by KevinAHM, same licence; used without changes to the weights. The included voices are listed in <code>voce/voci.json</code> with author and licence (CC0 or CC BY only). The MIT licence of ONNX Runtime and its third-party notices are in <code>voce/ONNXRUNTIME-LICENSE.txt</code> and <code>voce/ONNXRUNTIME-ThirdPartyNotices.txt</code>.</p>
+<h2>Note on MPL-2.0 components</h2>
+<p>The crates <code>cssparser</code>, <code>cssparser-macros</code>, <code>dtoa-short</code>, <code>option-ext</code>, <code>selectors</code> are distributed under the Mozilla Public License 2.0 and used without modification. The MPL-2.0 allows distribution in a closed-source commercial product; the source code of these components is available at https://crates.io.</p>
+<h2>Backend (Rust crates compiled into the Windows executable)</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Crate</th>
+<th>Version</th>
+<th>Licence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adler2</td>
+<td>2.0.1</td>
+<td>0BSD OR MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>aes</td>
+<td>0.9.4</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>aho-corasick</td>
+<td>1.1.5</td>
+<td>Unlicense OR MIT</td>
+</tr>
+<tr>
+<td>alloc-no-stdlib</td>
+<td>2.0.4</td>
+<td>BSD-3-Clause</td>
+</tr>
+<tr>
+<td>alloc-no-stdlib</td>
+<td>3.0.0</td>
+<td>BSD-3-Clause</td>
+</tr>
+<tr>
+<td>alloc-stdlib</td>
+<td>0.2.4</td>
+<td>BSD-3-Clause</td>
+</tr>
+<tr>
+<td>alloc-stdlib</td>
+<td>0.3.0</td>
+<td>BSD-3-Clause</td>
+</tr>
+<tr>
+<td>allocator-api2</td>
+<td>0.2.22</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>anyhow</td>
+<td>1.0.105</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>atoi_simd</td>
+<td>0.16.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>atomic-waker</td>
+<td>1.1.2</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>auto-launch</td>
+<td>0.6.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>base16ct</td>
+<td>0.2.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>base64</td>
+<td>0.22.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>base64</td>
+<td>0.23.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>base64ct</td>
+<td>1.8.3</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>bit-set</td>
+<td>0.8.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>bit-vec</td>
+<td>0.8.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>bitflags</td>
+<td>2.13.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>block-buffer</td>
+<td>0.10.4</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>block-buffer</td>
+<td>0.12.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>block-padding</td>
+<td>0.4.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>brotli</td>
+<td>9.1.3</td>
+<td>BSD-3-Clause AND MIT</td>
+</tr>
+<tr>
+<td>brotli-decompressor</td>
+<td>5.0.3</td>
+<td>BSD-3-Clause/MIT</td>
+</tr>
+<tr>
+<td>brotli-decompressor</td>
+<td>6.4.0</td>
+<td>BSD-3-Clause/MIT</td>
+</tr>
+<tr>
+<td>bs58</td>
+<td>0.5.1</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>bstr</td>
+<td>1.14.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>bumpalo</td>
+<td>3.20.4</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>byteorder</td>
+<td>1.5.0</td>
+<td>Unlicense OR MIT</td>
+</tr>
+<tr>
+<td>bytes</td>
+<td>1.12.2</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>calamine</td>
+<td>0.32.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>camino</td>
+<td>1.2.6</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>cargo-platform</td>
+<td>0.1.9</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>cargo_metadata</td>
+<td>0.19.2</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>cbc</td>
+<td>0.2.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>cfb</td>
+<td>0.14.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>cfg-if</td>
+<td>1.0.5</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>chacha20</td>
+<td>0.10.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>chrono</td>
+<td>0.4.45</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>cipher</td>
+<td>0.5.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>cobs</td>
+<td>0.3.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>codepage</td>
+<td>0.1.3</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>const-oid</td>
+<td>0.9.6</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>const-oid</td>
+<td>0.10.3</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>constant_time_eq</td>
+<td>0.6.2</td>
+<td>CC0-1.0 OR MIT-0 OR Apache-2.0</td>
+</tr>
+<tr>
+<td>cookie</td>
+<td>0.18.3</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>core_detect</td>
+<td>1.0.0</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>cpubits</td>
+<td>0.1.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>cpufeatures</td>
+<td>0.2.17</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>cpufeatures</td>
+<td>0.3.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>crc32fast</td>
+<td>1.5.6</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>crossbeam-channel</td>
+<td>0.5.17</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>crossbeam-utils</td>
+<td>0.8.23</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>crypto-bigint</td>
+<td>0.5.5</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>crypto-common</td>
+<td>0.1.7</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>crypto-common</td>
+<td>0.2.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>cssparser</td>
+<td>0.37.0</td>
+<td>MPL-2.0</td>
+</tr>
+<tr>
+<td>cssparser-macros</td>
+<td>0.7.1</td>
+<td>MPL-2.0</td>
+</tr>
+<tr>
+<td>ctor</td>
+<td>1.0.14</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>darling</td>
+<td>0.24.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>darling_core</td>
+<td>0.24.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>darling_macro</td>
+<td>0.24.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>debug_unsafe</td>
+<td>0.1.4</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>der</td>
+<td>0.7.10</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>deranged</td>
+<td>0.5.9</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>derive_more</td>
+<td>2.1.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>derive_more-impl</td>
+<td>2.1.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>digest</td>
+<td>0.10.7</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>digest</td>
+<td>0.11.3</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>dirs</td>
+<td>7.0.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>dirs-sys</td>
+<td>0.5.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>displaydoc</td>
+<td>0.2.7</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>dom_query</td>
+<td>0.28.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>dpi</td>
+<td>0.1.2</td>
+<td>Apache-2.0 AND MIT</td>
+</tr>
+<tr>
+<td>dtoa</td>
+<td>1.0.11</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>dtoa-short</td>
+<td>0.3.5</td>
+<td>MPL-2.0</td>
+</tr>
+<tr>
+<td>dunce</td>
+<td>1.0.5</td>
+<td>CC0-1.0 OR MIT-0 OR Apache-2.0</td>
+</tr>
+<tr>
+<td>dyn-clone</td>
+<td>1.0.20</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>ecb</td>
+<td>0.2.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>ecdsa</td>
+<td>0.16.9</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>either</td>
+<td>1.19.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>elliptic-curve</td>
+<td>0.13.8</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>embedded-io</td>
+<td>0.4.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>embedded-io</td>
+<td>0.6.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>encoding_rs</td>
+<td>0.8.44</td>
+<td>(Apache-2.0 OR MIT) AND BSD-3-Clause</td>
+</tr>
+<tr>
+<td>equivalent</td>
+<td>1.0.3</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>erased-serde</td>
+<td>0.4.11</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>fancy-regex</td>
+<td>0.18.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>fast-float2</td>
+<td>0.2.4</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>fastrand</td>
+<td>2.5.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>fdeflate</td>
+<td>0.3.7</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>ff</td>
+<td>0.13.1</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>flate2</td>
+<td>1.1.11</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>fnv</td>
+<td>1.0.7</td>
+<td>Apache-2.0 / MIT</td>
+</tr>
+<tr>
+<td>foldhash</td>
+<td>0.2.0</td>
+<td>Zlib</td>
+</tr>
+<tr>
+<td>form_urlencoded</td>
+<td>1.2.3</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>futures-channel</td>
+<td>0.3.34</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>futures-core</td>
+<td>0.3.34</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>futures-io</td>
+<td>0.3.34</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>futures-macro</td>
+<td>0.3.34</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>futures-sink</td>
+<td>0.3.34</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>futures-task</td>
+<td>0.3.34</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>futures-util</td>
+<td>0.3.34</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>generic-array</td>
+<td>0.14.7</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>getrandom</td>
+<td>0.2.17</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>getrandom</td>
+<td>0.3.4</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>getrandom</td>
+<td>0.4.3</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>glob</td>
+<td>0.3.4</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>global-hotkey</td>
+<td>0.8.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>group</td>
+<td>0.13.0</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>hashbrown</td>
+<td>0.12.3</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>hashbrown</td>
+<td>0.17.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>hashify</td>
+<td>0.2.9</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>heck</td>
+<td>0.5.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>hex</td>
+<td>0.4.3</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>hmac</td>
+<td>0.12.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>html5ever</td>
+<td>0.39.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>http</td>
+<td>1.5.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>http-body</td>
+<td>1.1.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>http-body-util</td>
+<td>0.1.5</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>http-range</td>
+<td>0.1.6</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>httparse</td>
+<td>1.10.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>hybrid-array</td>
+<td>0.4.15</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>hyper</td>
+<td>1.13.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>hyper-tls</td>
+<td>0.6.0</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>hyper-util</td>
+<td>0.1.21</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>ico</td>
+<td>0.6.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>icu_collections</td>
+<td>2.4.0</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>icu_locale_core</td>
+<td>2.4.0</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>icu_normalizer</td>
+<td>2.4.0</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>icu_normalizer_data</td>
+<td>2.4.0</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>icu_properties</td>
+<td>2.4.0</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>icu_properties_data</td>
+<td>2.4.0</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>icu_provider</td>
+<td>2.4.0</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>ident_case</td>
+<td>1.0.1</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>idna</td>
+<td>1.1.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>idna_adapter</td>
+<td>1.2.2</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>indexmap</td>
+<td>1.9.3</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>indexmap</td>
+<td>2.14.2</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>infer</td>
+<td>0.22.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>inout</td>
+<td>0.2.6</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>ipnet</td>
+<td>2.12.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>itertools</td>
+<td>0.14.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>itertools</td>
+<td>0.15.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>itoa</td>
+<td>1.0.19</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>jiff</td>
+<td>0.2.46</td>
+<td>Unlicense OR MIT</td>
+</tr>
+<tr>
+<td>jiff</td>
+<td>1.0.3</td>
+<td>Unlicense OR MIT</td>
+</tr>
+<tr>
+<td>jiff-core</td>
+<td>0.1.8</td>
+<td>Unlicense OR MIT</td>
+</tr>
+<tr>
+<td>jiff-core</td>
+<td>1.0.2</td>
+<td>Unlicense OR MIT</td>
+</tr>
+<tr>
+<td>jiff-tzdb</td>
+<td>0.1.10</td>
+<td>Unlicense OR MIT</td>
+</tr>
+<tr>
+<td>jiff-tzdb</td>
+<td>1.0.0</td>
+<td>Unlicense OR MIT</td>
+</tr>
+<tr>
+<td>jiff-tzdb-platform</td>
+<td>0.1.3</td>
+<td>Unlicense OR MIT</td>
+</tr>
+<tr>
+<td>jiff-tzdb-platform</td>
+<td>1.0.0</td>
+<td>Unlicense OR MIT</td>
+</tr>
+<tr>
+<td>json-patch</td>
+<td>4.2.0</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>jsonptr</td>
+<td>0.7.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>keyboard-types</td>
+<td>0.7.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>keyboard-types</td>
+<td>0.8.3</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>kitoken</td>
+<td>0.11.1</td>
+<td>BSD-2-Clause</td>
+</tr>
+<tr>
+<td>lazy_static</td>
+<td>1.5.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>libc</td>
+<td>0.2.191</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>libloading</td>
+<td>0.9.1</td>
+<td>ISC</td>
+</tr>
+<tr>
+<td>libm</td>
+<td>0.2.16</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>litemap</td>
+<td>0.8.3</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>lock_api</td>
+<td>0.4.14</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>log</td>
+<td>0.4.35</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>lopdf</td>
+<td>0.47.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>mail-parser</td>
+<td>0.11.9</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>markup5ever</td>
+<td>0.39.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>matrixmultiply</td>
+<td>0.3.11</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>md-5</td>
+<td>0.11.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>memchr</td>
+<td>2.8.3</td>
+<td>Unlicense OR MIT</td>
+</tr>
+<tr>
+<td>mime</td>
+<td>0.3.18</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>miniz_oxide</td>
+<td>0.8.9</td>
+<td>MIT OR Zlib OR Apache-2.0</td>
+</tr>
+<tr>
+<td>miniz_oxide</td>
+<td>0.9.1</td>
+<td>MIT OR Zlib OR Apache-2.0</td>
+</tr>
+<tr>
+<td>mio</td>
+<td>1.2.5</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>muda</td>
+<td>0.20.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>multiversion</td>
+<td>0.8.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>multiversion-macros</td>
+<td>0.8.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>multiversion_no_op</td>
+<td>1.0.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>native-tls</td>
+<td>0.2.18</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>ndarray</td>
+<td>0.17.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>new_debug_unreachable</td>
+<td>1.0.6</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>nom</td>
+<td>8.0.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>notify-rust</td>
+<td>4.19.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>num-bigint-dig</td>
+<td>0.8.6</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>num-complex</td>
+<td>0.4.6</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>num-conv</td>
+<td>0.2.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>num-integer</td>
+<td>0.1.47</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>num-iter</td>
+<td>0.1.46</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>num-traits</td>
+<td>0.2.19</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>once_cell</td>
+<td>1.21.4</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>open</td>
+<td>5.4.5</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>option-ext</td>
+<td>0.2.0</td>
+<td>MPL-2.0</td>
+</tr>
+<tr>
+<td>ort</td>
+<td>2.0.0-rc.15</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>ort-sys</td>
+<td>2.0.0-rc.15</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>orx-priority-queue</td>
+<td>1.9.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>os_info</td>
+<td>3.15.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>p256</td>
+<td>0.13.2</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>p384</td>
+<td>0.13.1</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>parking_lot</td>
+<td>0.12.5</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>parking_lot_core</td>
+<td>0.9.12</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>percent-encoding</td>
+<td>2.3.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>phf</td>
+<td>0.13.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>phf_generator</td>
+<td>0.13.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>phf_macros</td>
+<td>0.13.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>phf_shared</td>
+<td>0.13.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>pin-project-lite</td>
+<td>0.2.18</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>pkcs1</td>
+<td>0.7.5</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>pkcs8</td>
+<td>0.10.2</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>plist</td>
+<td>1.10.4</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>png</td>
+<td>0.18.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>postcard</td>
+<td>1.2.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>potential_utf</td>
+<td>0.1.6</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>powerfmt</td>
+<td>0.2.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>ppv-lite86</td>
+<td>0.2.21</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>precomputed-hash</td>
+<td>0.1.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>primeorder</td>
+<td>0.13.6</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>proc-macro2</td>
+<td>1.0.107</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>prost</td>
+<td>0.13.5</td>
+<td>Apache-2.0</td>
+</tr>
+<tr>
+<td>prost-derive</td>
+<td>0.13.5</td>
+<td>Apache-2.0</td>
+</tr>
+<tr>
+<td>quick-xml</td>
+<td>0.38.4</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>quick-xml</td>
+<td>0.42.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>quote</td>
+<td>1.0.47</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>rand</td>
+<td>0.8.8</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>rand</td>
+<td>0.10.4</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>rand_chacha</td>
+<td>0.3.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>rand_core</td>
+<td>0.6.4</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>rand_core</td>
+<td>0.10.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>rangemap</td>
+<td>1.9.0</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>raw-window-handle</td>
+<td>0.6.2</td>
+<td>MIT OR Apache-2.0 OR Zlib</td>
+</tr>
+<tr>
+<td>rawpointer</td>
+<td>0.2.1</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>ref-cast</td>
+<td>1.0.27</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>ref-cast-impl</td>
+<td>1.0.27</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>regex</td>
+<td>1.13.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>regex-automata</td>
+<td>0.4.19</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>regex-syntax</td>
+<td>0.8.12</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>reqwest</td>
+<td>0.13.5</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>rfc6979</td>
+<td>0.4.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>rfd</td>
+<td>0.17.2</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>rsa</td>
+<td>0.9.10</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>rust_xlsxwriter</td>
+<td>0.104.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>rustc-hash</td>
+<td>2.1.3</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>rustls-pki-types</td>
+<td>1.16.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>ryu</td>
+<td>1.0.23</td>
+<td>Apache-2.0 OR BSL-1.0</td>
+</tr>
+<tr>
+<td>same-file</td>
+<td>1.0.6</td>
+<td>Unlicense/MIT</td>
+</tr>
+<tr>
+<td>schannel</td>
+<td>0.1.30</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>schemars</td>
+<td>0.8.22</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>schemars</td>
+<td>0.9.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>schemars</td>
+<td>1.2.3</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>schemars_derive</td>
+<td>0.8.22</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>scopeguard</td>
+<td>1.2.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>sec1</td>
+<td>0.7.3</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>selectors</td>
+<td>0.38.0</td>
+<td>MPL-2.0</td>
+</tr>
+<tr>
+<td>semver</td>
+<td>1.0.28</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>sentencepiece-model</td>
+<td>0.1.4</td>
+<td>BSD-2-Clause</td>
+</tr>
+<tr>
+<td>serde</td>
+<td>1.0.229</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>serde-untagged</td>
+<td>0.1.9</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>serde_core</td>
+<td>1.0.229</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>serde_derive</td>
+<td>1.0.229</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>serde_derive_internals</td>
+<td>0.29.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>serde_json</td>
+<td>1.0.154</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>serde_repr</td>
+<td>0.1.21</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>serde_spanned</td>
+<td>1.1.3</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>serde_urlencoded</td>
+<td>0.7.1</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>serde_with</td>
+<td>3.25.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>serde_with_macros</td>
+<td>3.25.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>serialize-to-javascript</td>
+<td>0.1.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>serialize-to-javascript-impl</td>
+<td>0.1.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>servo_arc</td>
+<td>0.4.3</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>sha1</td>
+<td>0.10.7</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>sha2</td>
+<td>0.10.9</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>sha2</td>
+<td>0.11.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>signature</td>
+<td>2.2.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>simd-adler32</td>
+<td>0.3.10</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>simdutf8</td>
+<td>0.1.5</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>siphasher</td>
+<td>1.0.4</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>slab</td>
+<td>0.4.12</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>smallvec</td>
+<td>1.16.6</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>socket2</td>
+<td>0.6.5</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>softbuffer</td>
+<td>0.4.8</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>spin</td>
+<td>0.9.9</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>spki</td>
+<td>0.7.3</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>stable_deref_trait</td>
+<td>1.2.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>string_cache</td>
+<td>0.9.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>stringprep</td>
+<td>0.1.5</td>
+<td>MIT/Apache-2.0</td>
+</tr>
+<tr>
+<td>strsim</td>
+<td>0.11.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>subtle</td>
+<td>2.6.1</td>
+<td>BSD-3-Clause</td>
+</tr>
+<tr>
+<td>syn</td>
+<td>2.0.119</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>syn</td>
+<td>3.0.10</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>sync_wrapper</td>
+<td>1.0.2</td>
+<td>Apache-2.0</td>
+</tr>
+<tr>
+<td>synstructure</td>
+<td>0.14.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>tao</td>
+<td>0.37.3</td>
+<td>Apache-2.0</td>
+</tr>
+<tr>
+<td>target-features</td>
+<td>0.1.6</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>tauri</td>
+<td>2.12.7</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-codegen</td>
+<td>2.7.6</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-macros</td>
+<td>2.7.6</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-plugin-autostart</td>
+<td>2.7.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-plugin-dialog</td>
+<td>2.8.4</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-plugin-fs</td>
+<td>2.7.1</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-plugin-global-shortcut</td>
+<td>2.4.1</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-plugin-notification</td>
+<td>2.8.1</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-plugin-opener</td>
+<td>2.7.3</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-plugin-single-instance</td>
+<td>2.5.5</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-runtime</td>
+<td>2.12.4</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-runtime-wry</td>
+<td>2.12.5</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-utils</td>
+<td>2.10.4</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tauri-winrt-notification</td>
+<td>0.8.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>tendril</td>
+<td>0.5.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>thiserror</td>
+<td>2.0.21</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>thiserror-impl</td>
+<td>2.0.21</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>time</td>
+<td>0.3.55</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>time-core</td>
+<td>0.1.9</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>time-macros</td>
+<td>0.2.32</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>tinystr</td>
+<td>0.8.5</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>tinyvec</td>
+<td>1.13.3</td>
+<td>Zlib OR Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>tokio</td>
+<td>1.54.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>tokio-native-tls</td>
+<td>0.3.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>tokio-util</td>
+<td>0.7.20</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>toml</td>
+<td>1.2.3+spec-1.1.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>toml_datetime</td>
+<td>1.1.3+spec-1.1.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>toml_parser</td>
+<td>1.1.7+spec-1.1.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>toml_writer</td>
+<td>1.2.0+spec-1.1.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>tower</td>
+<td>0.5.3</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>tower-http</td>
+<td>0.6.11</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>tower-layer</td>
+<td>0.3.3</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>tower-service</td>
+<td>0.3.3</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>tracing</td>
+<td>0.1.44</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>tracing-attributes</td>
+<td>0.1.31</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>tracing-core</td>
+<td>0.1.36</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>trash</td>
+<td>5.4.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>tray-icon</td>
+<td>0.25.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>try-lock</td>
+<td>0.2.5</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>typed-path</td>
+<td>0.13.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>typeid</td>
+<td>1.0.3</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>typenum</td>
+<td>1.20.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>unicode-bidi</td>
+<td>0.3.18</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>unicode-ident</td>
+<td>1.0.27</td>
+<td>(MIT OR Apache-2.0) AND Unicode-3.0</td>
+</tr>
+<tr>
+<td>unicode-normalization</td>
+<td>0.1.26</td>
+<td>(MIT OR Apache-2.0) AND Unicode-3.0</td>
+</tr>
+<tr>
+<td>unicode-properties</td>
+<td>0.1.5</td>
+<td>(MIT OR Apache-2.0) AND Unicode-3.0</td>
+</tr>
+<tr>
+<td>unicode-segmentation</td>
+<td>1.13.3</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>url</td>
+<td>2.5.9</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>urlpattern</td>
+<td>0.6.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>utf8_iter</td>
+<td>1.1.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>utf_types</td>
+<td>1.0.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>uuid</td>
+<td>1.29.3</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>walkdir</td>
+<td>2.5.1</td>
+<td>Unlicense/MIT</td>
+</tr>
+<tr>
+<td>want</td>
+<td>0.3.2</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>web-time</td>
+<td>1.1.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>web_atoms</td>
+<td>0.2.6</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>webview2-com</td>
+<td>0.39.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>webview2-com-macros</td>
+<td>0.8.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>webview2-com-sys</td>
+<td>0.39.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>weezl</td>
+<td>0.2.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>winapi-util</td>
+<td>0.1.11</td>
+<td>Unlicense OR MIT</td>
+</tr>
+<tr>
+<td>window-vibrancy</td>
+<td>0.8.1</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>windows</td>
+<td>0.62.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-collections</td>
+<td>0.3.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-core</td>
+<td>0.62.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-future</td>
+<td>0.3.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-implement</td>
+<td>0.60.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-interface</td>
+<td>0.59.3</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-link</td>
+<td>0.2.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-numerics</td>
+<td>0.3.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-registry</td>
+<td>0.6.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-result</td>
+<td>0.4.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-strings</td>
+<td>0.5.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-sys</td>
+<td>0.59.0</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-sys</td>
+<td>0.61.2</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-targets</td>
+<td>0.52.6</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-threading</td>
+<td>0.2.1</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows-version</td>
+<td>0.1.7</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>windows_x86_64_msvc</td>
+<td>0.52.6</td>
+<td>MIT OR Apache-2.0</td>
+</tr>
+<tr>
+<td>winnow</td>
+<td>1.0.5</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>writeable</td>
+<td>0.6.4</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>wry</td>
+<td>0.57.4</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>yoke</td>
+<td>0.8.4</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>yoke-derive</td>
+<td>0.8.4</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>zerocopy</td>
+<td>0.8.66</td>
+<td>BSD-2-Clause OR Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>zerofrom</td>
+<td>0.1.8</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>zerofrom-derive</td>
+<td>0.1.8</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>zeroize</td>
+<td>1.9.2</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>zeroize_derive</td>
+<td>1.5.0</td>
+<td>Apache-2.0 OR MIT</td>
+</tr>
+<tr>
+<td>zerotrie</td>
+<td>0.2.5</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>zerovec</td>
+<td>0.11.9</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>zerovec-derive</td>
+<td>0.11.7</td>
+<td>Unicode-3.0</td>
+</tr>
+<tr>
+<td>zip</td>
+<td>4.6.1</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>zip</td>
+<td>9.9.0</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>zlib-rs</td>
+<td>0.6.9</td>
+<td>Zlib</td>
+</tr>
+<tr>
+<td>zmij</td>
+<td>1.0.23</td>
+<td>MIT</td>
+</tr>
+<tr>
+<td>zopfli</td>
+<td>0.8.4</td>
+<td>Apache-2.0</td>
+</tr>
+</tbody>
+</table></div>
+<h2>This website</h2><p>Inter and Space Grotesk fonts, SIL Open Font License 1.1 (texts in <a href="../assets/font/LICENSE-Inter.txt">assets/font</a>).</p>
+</div></section>
+</main>
+<footer class="piede band"><div class="wrap">
+  <form class="news" action="https://e17cc4b3.sibforms.com/serve/MUIFAEfja4JIWc0eBVrf58a7m4DWOOIjW8EdJo2QLl92XM_K5w8C9TlEAOAG01vcjWr9PvqpFMoaUE7we-vlSoOp-nztEkVyKc6k1geGmftR6l8AxZ-bOWel5yjHbzn_LVMvqk0exegKOPvwTp3v4oM-KWYdDEIHW_WBiQlXjWgegqvj9I0upN5_2sNdswKzWVFfqVaru0lvO_O6MA==" method="post" novalidate>
+    <div><h3>The Flagwise Studio newsletter</h3><p>One email a month: what's new in the app, a practical tip for keeping your office organised, and a heads-up when it's out on the Microsoft Store.</p></div>
+    <div class="news-campi">
+      <label class="vis" for="newsEmail">Your email address</label>
+      <div class="news-riga"><input id="newsEmail" type="email" name="EMAIL" autocomplete="email" placeholder="name@company.com" required><button class="btn pri" type="submit">Subscribe</button></div>
+      <input class="nascosto" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">
+      <p class="news-esito" role="status">You'll get an email to confirm your subscription. You can unsubscribe at any time with the link at the bottom of every newsletter. <a href="privacy.html#newsletter">Privacy</a></p>
+    </div>
+  </form>
+  <div><a class="logo" href="index.html"><img src="../logo.svg" alt="" width="34" height="34">Flagwise <span>Studio</span></a>
+    <p style="margin-top:12px">The file manager for people who juggle cases, clients and deadlines. Everything stays on your PC.</p></div>
+  <div><h3>Flagwise Studio</h3><a href="funzioni.html">Features</a><a href="prezzo.html">Pricing and requirements</a><a href="storia.html">How it started</a><a href="per-chi.html">Who it's for</a><a href="novita.html">Coming soon</a><a href="testimonial.html">Become a testimonial</a></div>
+  <div><h3>From the same developer</h3><a href="exscribo.html">Exscribo Studio</a><h3 style="margin-top:18px">Help</h3><a href="assistenza.html">Support and manual</a><a href="mailto:support@flagwisestudio.com">support@flagwisestudio.com</a><a href="mailto:info@flagwisestudio.com">info@flagwisestudio.com</a></div>
+  <div><h3>Legal</h3><a href="privacy.html">Privacy policy</a><a href="termini.html">Terms of use</a><a href="licenze.html">Third-party licences</a></div>
+  <p class="fine">© 2026 Filippo Frosi · Flagwise Studio. This website uses no cookies: visits are counted anonymously. Microsoft, Windows, Outlook and Microsoft 365 are trademarks of Microsoft Corporation.</p>
+</div></footer>
+</body>
+</html>

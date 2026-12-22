@@ -16,6 +16,10 @@ UMAMI = '<script defer src="https://cloud.umami.is/script.js" data-website-id="4
 # moduli della newsletter (Brevo, doppia conferma): uno per lingua, ognuno con la sua email di conferma
 BREVO = {
     "it": "https://e17cc4b3.sibforms.com/serve/MUIFAEfja4JIWc0eBVrf58a7m4DWOOIjW8EdJo2QLl92XM_K5w8C9TlEAOAG01vcjWr9PvqpFMoaUE7we-vlSoOp-nztEkVyKc6k1geGmftR6l8AxZ-bOWel5yjHbzn_LVMvqk0exegKOPvwTp3v4oM-KWYdDEIHW_WBiQlXjWgegqvj9I0upN5_2sNdswKzWVFfqVaru0lvO_O6MA==",
+    "en": "https://e17cc4b3.sibforms.com/serve/MUIFAO2xo2l9v_YwW_wlvGTQfuuVNLlA4FxOeNOpQaUQV2YYYaVYu-xZzQ6x14vowTDjMjP3lBd5zm26_9v5-fIAx4bBbQDtmR3Ugt24VMFO6Jycxbzl4PJJcGNETsb3HpxX8veT8pH3HW8CjKpDd26A7fpdLbQ4g0ASdU0hSyroF5Ci2nMrWvwGscw1EFLEOx-ON9aEkDq0FsUhtQ==",
+    "de": "https://e17cc4b3.sibforms.com/serve/MUIFAFG06Y09ftJzUTgolHl0Bu3U0Ixu1AW5anA-2hsBZ5EYckRUvB713Gtnv1avC2q7NsYxtyXb9uy_TtepyO7xEkWeb9y6CX7N6RvhNAcDIozZtKeFZKdO96bJk-_94EIOxCL3SHvChN6F6p77X0El4LBE1mZcb3LUC-Rh1iXXdsehR_qS62fYZGghzu4KPbhlQOVyrwY3ePr6UA==",
+    "es": "https://e17cc4b3.sibforms.com/serve/MUIFAKujogpdmZDaGOE-d93WcHfoiTKrmdO2sj2m51_k-m-EzaRd-dei1-aRRb9Dp0X2eali16rTKtExJvzTKPsBvZOeEeVBfUaZNwajqTVKNxNZ9EgkM9lQWBl_z0_nERuyZ1X7b7KyqrlqPe62hw6_2C4qY-dLzyixbyTo6_aHsc4XnKKMskBRYGrsftXoK6gTNpgXaG7-fFvQwg==",
+    "fr": "https://e17cc4b3.sibforms.com/serve/MUIFAGmm_PlwnQcGXPaB5W5Onm3grtBltXxz_RYKc46bpFV1Eyea5eKDXPYaYLewtyhSFxsc4TCZlfaqB8CE5OJhwpIrXbl7plVIKssBo5FDoooXq8l49gJHg_p_vnbXsNbBITupyvyFiiabz9acYN1Z3GlHXoNTRAmTcoTIuE-7jLXYACcrl8JRiTv56koAh6nqPwXmGh5RuRJL1w==",
 }
 
 T = {
@@ -131,7 +135,7 @@ PIEDE = """</main>
       <label class="vis" for="newsEmail">{news_lbl}</label>
       <div class="news-riga"><input id="newsEmail" type="email" name="EMAIL" autocomplete="email" placeholder="{news_ph}" required><button class="btn pri" type="submit">{news_btn}</button></div>
       <input class="nascosto" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="locale" value="{lang}"><input type="hidden" name="html_type" value="simple">
+      <input type="hidden" name="locale" value="{lang}"><input type="hidden" name="LINGUA" value="{lang}"><input type="hidden" name="html_type" value="simple">
       <p class="news-esito" role="status">{news_nota} <a href="privacy.html#newsletter">{privacy}</a></p>
     </div>
   </form>

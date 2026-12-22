@@ -111,13 +111,13 @@ form .btn{border:0;cursor:pointer;justify-self:start}
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </main>
 <footer class="piede band"><div class="wrap">
-  <form class="news" action="https://e17cc4b3.sibforms.com/serve/MUIFAEfja4JIWc0eBVrf58a7m4DWOOIjW8EdJo2QLl92XM_K5w8C9TlEAOAG01vcjWr9PvqpFMoaUE7we-vlSoOp-nztEkVyKc6k1geGmftR6l8AxZ-bOWel5yjHbzn_LVMvqk0exegKOPvwTp3v4oM-KWYdDEIHW_WBiQlXjWgegqvj9I0upN5_2sNdswKzWVFfqVaru0lvO_O6MA==" method="post" novalidate>
+  <form class="news" action="https://e17cc4b3.sibforms.com/serve/MUIFAO2xo2l9v_YwW_wlvGTQfuuVNLlA4FxOeNOpQaUQV2YYYaVYu-xZzQ6x14vowTDjMjP3lBd5zm26_9v5-fIAx4bBbQDtmR3Ugt24VMFO6Jycxbzl4PJJcGNETsb3HpxX8veT8pH3HW8CjKpDd26A7fpdLbQ4g0ASdU0hSyroF5Ci2nMrWvwGscw1EFLEOx-ON9aEkDq0FsUhtQ==" method="post" novalidate>
     <div><h3>The Flagwise Studio newsletter</h3><p>One email a month: what's new in the app, a practical tip for keeping your office organised, and a heads-up when it's out on the Microsoft Store.</p></div>
     <div class="news-campi">
       <label class="vis" for="newsEmail">Your email address</label>
       <div class="news-riga"><input id="newsEmail" type="email" name="EMAIL" autocomplete="email" placeholder="name@company.com" required><button class="btn pri" type="submit">Subscribe</button></div>
       <input class="nascosto" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">
+      <input type="hidden" name="locale" value="en"><input type="hidden" name="LINGUA" value="en"><input type="hidden" name="html_type" value="simple">
       <p class="news-esito" role="status">You'll get an email to confirm your subscription. You can unsubscribe at any time with the link at the bottom of every newsletter. <a href="privacy.html#newsletter">Privacy</a></p>
     </div>
   </form>

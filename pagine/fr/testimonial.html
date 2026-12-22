@@ -1,0 +1,84 @@
+Devenir témoin · Flagwise Studio
+Des professionnels qui utilisent Flagwise Studio : une vidéo sincère sur votre travail en échange de la licence complète. Règles, étapes et candidature.
+testimonial
+<style>
+.tm .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:start}
+.passi{counter-reset:p;list-style:none;padding:0;margin:24px 0}
+.passi li{counter-increment:p;position:relative;padding:0 0 18px 52px}
+.passi li::before{content:counter(p);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;background:var(--ciano);color:#062030;font:700 18px/36px "Space Grotesk",sans-serif;text-align:center}
+.passi b{display:block}
+.passi span{color:var(--soft)}
+.regole{background:var(--bg2);border-radius:14px;padding:20px 24px}
+.regole ul{padding-left:20px;margin:0}
+.regole li{margin-bottom:8px}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px Inter,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px;width:100%}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--viola);outline-offset:1px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:22px;min-height:22px;margin-top:2px;flex:none}
+form .btn{border:0;cursor:pointer;justify-self:start}
+#esito{margin:0;font-size:15px}
+@media(max-width:860px){.tm .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band tm"><div class="wrap">
+  <div>
+    <h1>Devenir témoin</h1>
+    <p class="lead">Vous utilisez Flagwise Studio dans votre travail ? Racontez-le dans une courte vidéo sincère : en échange, vous recevez la licence complète de Flagwise, pour toujours.</p>
+    <ol class="passi">
+      <li><b>Vous posez votre candidature ici</b><span>Vous nous dites qui vous êtes et quel est votre métier.</span></li>
+      <li><b>Vous utilisez Flagwise pour de vrai</b><span>Avec l'essai gratuit de 30 jours du Microsoft Store, sur vos dossiers.</span></li>
+      <li><b>Vous enregistrez la vidéo pendant l'essai</b><span>30 à 60 secondes au téléphone : qui vous êtes, quel problème vous aviez, ce que vous utilisez dans Flagwise. Nous vous envoyons quelques questions pour vous guider, pas un script.</span></li>
+      <li><b>Vous nous envoyez la vidéo et l'autorisation</b><span>L'autorisation précise où et pendant combien de temps nous utiliserons la vidéo, y compris dans la publicité payante ; vous pouvez en demander le retrait.</span></li>
+      <li><b>Vous recevez la licence</b><span>Un code du Microsoft Store : Flagwise passe de l'essai à la version achetée, sans réinstallation.</span></li>
+    </ol>
+    <div class="regole">
+      <h2 style="font-size:22px">Les règles</h2>
+      <ul>
+        <li>La licence est pour la vidéo, <b>pas pour une vidéo positive</b> : vous pouvez aussi dire ce qui ne vous plaît pas ou ce que vous amélioreriez.</li>
+        <li>Nous utiliserons la vidéo sur le site, sur les réseaux sociaux et dans la publicité de Flagwise, toujours avec la mention qu'elle a été réalisée en échange de la licence. Il faut aussi le dire dans la vidéo, par exemple : « J'ai enregistré cette vidéo en échange d'une licence de Flagwise Studio. » Si vous le souhaitez, vous pouvez aussi la publier sur vos propres canaux, avec la même mention.</li>
+        <li>C'est nous qui choisissons les vidéos à publier ; si nous n'utilisons pas la vôtre, la licence reste à vous.</li>
+        <li>Pas d'avis sur le Store en échange de la licence : si vous souhaitez en laisser un, c'est un choix libre.</li>
+        <li>Si votre profession a des règles sur la publicité (par exemple le barreau ou l'ordre des médecins), vérifiez-les avant de postuler.</li>
+      </ul>
+    </div>
+  </div>
+
+  <form id="cand" novalidate>
+    <h2 style="font-size:26px;margin:0">Candidature</h2>
+    <label>Nom et prénom<input id="nome" name="nome" autocomplete="name" required></label>
+    <label>E-mail<input id="email" name="email" type="email" autocomplete="email" required></label>
+    <label>Profession<select id="prof" name="prof" required>
+      <option value="">Choisir…</option><option>Expert-comptable, gestionnaire de paie</option><option>Avocat</option><option>Notaire</option><option>Géomètre, architecte, ingénieur</option><option>Syndic de copropriété</option><option>Agence immobilière, assurances</option><option>Entreprise du bâtiment</option><option>Artisan</option><option>Médecin, dentiste, kinésithérapeute</option><option>Autre</option>
+    </select></label>
+    <label>Ville<input id="citta" name="citta" autocomplete="address-level2"></label>
+    <label>Depuis combien d'années exercez-vous ce métier ?<input id="anni" name="anni" inputmode="numeric"></label>
+    <label>Quelques lignes sur votre façon de travailler aujourd'hui<textarea id="msg" name="msg" rows="4"></textarea></label>
+    <label class="check"><input id="ok" name="ok" type="checkbox" required><span>J'ai lu les règles et la<a href="privacy.html">politique de confidentialité</a>.</span></label>
+    <button class="btn pri" type="submit">Préparer l'e-mail de candidature</button>
+    <p id="esito" class="note">Le bouton ouvre votre logiciel de messagerie avec la candidature déjà rédigée pour info@flagwisestudio.com : c'est vous qui l'envoyez. S'il ne s'ouvre pas, écrivez-nous directement à cette adresse.</p>
+  </form>
+</div></section>
+
+<script>
+{
+  const f = document.getElementById("cand"), $ = (i) => document.getElementById(i), out = $("esito");
+  f.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const mancano = [["nome", "nom"], ["email", "email"], ["prof", "profession"]].filter(([i]) => !$(i).value.trim()).map(([, n]) => n);
+    if (mancano.length || !$("ok").checked) {
+      out.textContent = mancano.length ? "Il manque : " + mancano.join(", ") + "." : "Cochez la case des règles et de la politique de confidentialité.";
+      return;
+    }
+    const righe = [
+      "Nom: " + $("nome").value.trim(), "Email: " + $("email").value.trim(), "Profession: " + $("prof").value,
+      "Ville: " + $("citta").value.trim(), "Années de métier: " + $("anni").value.trim(), "", $("msg").value.trim(), "",
+      "J'ai lu les règles pour les témoins et la politique de confidentialité.",
+    ];
+    if (window.fwConta) window.fwConta("testimonial-candidatura");
+    location.href = "mailto:info@flagwisestudio.com?subject=" + encodeURIComponent("Candidature témoin - " + $("nome").value.trim()) + "&body=" + encodeURIComponent(righe.join("\n"));
+    out.textContent = "Votre logiciel de messagerie s'ouvre : vérifiez le message et cliquez sur Envoyer. S'il ne s'ouvre pas, écrivez à info@flagwisestudio.com.";
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>

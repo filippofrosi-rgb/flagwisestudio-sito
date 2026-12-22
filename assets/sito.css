@@ -75,6 +75,6 @@ video.anim{width:100%;background:#e9ecf5}
 .top .lingue a:hover{background:#ffffff14;color:#fff}
 .top .lingue a[aria-current]{color:var(--ciano);background:none}
 .lingue-m{display:none}
-@media(max-width:1480px){.menu[open] .lingue-m{display:flex;flex-wrap:wrap;gap:4px;padding-top:8px;margin-top:6px;border-top:1px solid #ffffff14}
+@media(max-width:1480px){.top .lingue{display:none}.menu[open] .lingue-m{display:flex;flex-wrap:wrap;gap:4px;padding-top:8px;margin-top:6px;border-top:1px solid #ffffff14}
   .top .lingue-m a{font-size:15px}
   .top .lingue-m a[aria-current]{color:var(--ciano);font-weight:600}}

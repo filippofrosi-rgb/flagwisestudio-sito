@@ -1,0 +1,84 @@
+Sé testimonio · Flagwise Studio
+Profesionales que usan Flagwise Studio: un vídeo sincero sobre tu trabajo a cambio de la licencia completa. Reglas, pasos y solicitud.
+testimonial
+<style>
+.tm .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:start}
+.passi{counter-reset:p;list-style:none;padding:0;margin:24px 0}
+.passi li{counter-increment:p;position:relative;padding:0 0 18px 52px}
+.passi li::before{content:counter(p);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;background:var(--ciano);color:#062030;font:700 18px/36px "Space Grotesk",sans-serif;text-align:center}
+.passi b{display:block}
+.passi span{color:var(--soft)}
+.regole{background:var(--bg2);border-radius:14px;padding:20px 24px}
+.regole ul{padding-left:20px;margin:0}
+.regole li{margin-bottom:8px}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px Inter,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px;width:100%}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--viola);outline-offset:1px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:22px;min-height:22px;margin-top:2px;flex:none}
+form .btn{border:0;cursor:pointer;justify-self:start}
+#esito{margin:0;font-size:15px}
+@media(max-width:860px){.tm .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band tm"><div class="wrap">
+  <div>
+    <h1>Sé testimonio</h1>
+    <p class="lead">¿Usas Flagwise Studio en tu trabajo? Cuéntalo en un vídeo breve y sincero: a cambio recibes la licencia completa de Flagwise, para siempre.</p>
+    <ol class="passi">
+      <li><b>Te inscribes aquí</b><span>Nos dices quién eres y a qué te dedicas.</span></li>
+      <li><b>Usas Flagwise de verdad</b><span>Con la prueba gratuita de 30 días de Microsoft Store, con tus carpetas.</span></li>
+      <li><b>Grabas el vídeo durante la prueba</b><span>30–60 segundos con el móvil: quién eres, qué problema tenías, qué usas de Flagwise. Te enviamos unas preguntas de guía, no un guion.</span></li>
+      <li><b>Nos envías el vídeo y la autorización</b><span>La autorización indica dónde y durante cuánto tiempo usaremos el vídeo, también en publicidad de pago; puedes pedir que se retire.</span></li>
+      <li><b>Recibes la licencia</b><span>Un código de Microsoft Store: Flagwise pasa de prueba a comprado, sin reinstalar.</span></li>
+    </ol>
+    <div class="regole">
+      <h2 style="font-size:22px">Las reglas</h2>
+      <ul>
+        <li>La licencia es por el vídeo, <b>no por un vídeo positivo</b>: también puedes decir lo que no te gusta o lo que mejorarías.</li>
+        <li>Usaremos el vídeo en el sitio web, en redes sociales y en la publicidad de Flagwise, siempre con la indicación de que se hizo a cambio de la licencia. También hay que decirlo en el vídeo, por ejemplo: «He grabado este vídeo a cambio de la licencia de Flagwise Studio». Si quieres, también puedes publicarlo en tus canales, con la misma indicación.</li>
+        <li>Elegimos nosotros qué vídeos publicar; si no usamos el tuyo, la licencia sigue siendo tuya.</li>
+        <li>Nada de reseñas en la Store a cambio de la licencia: si quieres dejar una, es una decisión libre.</li>
+        <li>Si tu profesión tiene normas sobre publicidad (por ejemplo, el colegio de abogados o de médicos), revísalas antes de inscribirte.</li>
+      </ul>
+    </div>
+  </div>
+
+  <form id="cand" novalidate>
+    <h2 style="font-size:26px;margin:0">Solicitud</h2>
+    <label>Nombre y apellidos<input id="nome" name="nome" autocomplete="name" required></label>
+    <label>Correo<input id="email" name="email" type="email" autocomplete="email" required></label>
+    <label>Profesión<select id="prof" name="prof" required>
+      <option value="">Elige…</option><option>Asesor fiscal, asesor laboral</option><option>Abogado</option><option>Notario</option><option>Aparejador, arquitecto, ingeniero</option><option>Administrador de fincas</option><option>Agencia inmobiliaria, seguros</option><option>Empresa constructora</option><option>Artesano</option><option>Médico, dentista, fisioterapeuta</option><option>Otra</option>
+    </select></label>
+    <label>Ciudad<input id="citta" name="citta" autocomplete="address-level2"></label>
+    <label>¿Cuántos años llevas en este trabajo?<input id="anni" name="anni" inputmode="numeric"></label>
+    <label>Un par de líneas sobre cómo trabajas hoy<textarea id="msg" name="msg" rows="4"></textarea></label>
+    <label class="check"><input id="ok" name="ok" type="checkbox" required><span>He leído las reglas y la<a href="privacy.html">política de privacidad</a>.</span></label>
+    <button class="btn pri" type="submit">Preparar el correo de solicitud</button>
+    <p id="esito" class="note">El botón abre tu programa de correo con la solicitud ya escrita para info@flagwisestudio.com: la envías tú. Si no se abre, escríbenos directamente a esa dirección.</p>
+  </form>
+</div></section>
+
+<script>
+{
+  const f = document.getElementById("cand"), $ = (i) => document.getElementById(i), out = $("esito");
+  f.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const mancano = [["nome", "nombre"], ["email", "email"], ["prof", "profesión"]].filter(([i]) => !$(i).value.trim()).map(([, n]) => n);
+    if (mancano.length || !$("ok").checked) {
+      out.textContent = mancano.length ? "Falta: " + mancano.join(", ") + "." : "Marca la casilla de las reglas y de la política de privacidad.";
+      return;
+    }
+    const righe = [
+      "Nombre: " + $("nome").value.trim(), "Email: " + $("email").value.trim(), "Profesión: " + $("prof").value,
+      "Ciudad: " + $("citta").value.trim(), "Años de trabajo: " + $("anni").value.trim(), "", $("msg").value.trim(), "",
+      "He leído las reglas para los testimonios y la política de privacidad.",
+    ];
+    if (window.fwConta) window.fwConta("testimonial-candidatura");
+    location.href = "mailto:info@flagwisestudio.com?subject=" + encodeURIComponent("Solicitud de testimonio - " + $("nome").value.trim()) + "&body=" + encodeURIComponent(righe.join("\n"));
+    out.textContent = "Se está abriendo tu programa de correo: revisa el mensaje y pulsa Enviar. Si no se abre, escribe a info@flagwisestudio.com.";
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>

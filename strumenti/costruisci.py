@@ -10,6 +10,7 @@ import pathlib, html, re
 RADICE = pathlib.Path(__file__).resolve().parent.parent
 SITO = "https://flagwisestudio.com"
 LINGUE = ["it", "en", "de", "es", "fr"]
+HL = {"it": "it-IT", "en": "en-US", "de": "de-DE", "es": "es-ES", "fr": "fr-FR"}
 NOMI_LINGUA = {"it": "Italiano", "en": "English", "de": "Deutsch", "es": "Español", "fr": "Français"}
 # statistiche senza cookie (Umami Cloud, server UE)
 UMAMI = '<script defer src="https://cloud.umami.is/script.js" data-website-id="45bb6649-859d-4a66-8a20-f7194461d62a" data-domains="flagwisestudio.com"></script>'
@@ -190,7 +191,7 @@ def costruisci():
             if p:  # le pagine nelle cartelle delle lingue usano le risorse della cartella principale
                 corpo = re.sub(r'((?:src|href|poster)=")(assets/|logo\.svg)', r"\1" + p + r"\2", corpo)
             menu = "".join(f'<a href="{n}.html"{" aria-current=page" if n == attiva else ""}>{tt}</a>' for n, tt in t["menu"])
-            store = f'<a class="btn pri" href="prezzo.html#store">{t["prova"]}</a>'
+            store = f'<a class="btn pri" href="https://apps.microsoft.com/detail/9PKV0NN7ZDCV?hl={HL[lang]}">{t["prova"]}</a>'
             ling = disponibili[nome]
             voci = "".join(
                 f'<a href="{rel(lang, l, nome)}" hreflang="{l}" lang="{l}"' + (' aria-current="true"' if l == lang else "") + f' title="{NOMI_LINGUA[l]}">{l.upper()}</a>'
